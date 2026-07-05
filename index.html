@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>時差 · Jisa — no shared now, only exchanged thens</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500;600&family=Shippori+Mincho:wght@500;700&display=swap');
+  :root{ --ink-bg:#161310; --coral:#e08a6a; --coral-hi:#f0a886; --coral-br:#cc785c;
+    --text:#e9e0d2; --dim:#8a7360; --border:rgba(224,138,106,0.14); --ice:#eaf6ff; --green:#6fbf8a; }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ink-bg);color:var(--text);font-family:Newsreader,Georgia,serif;line-height:1.68;
+    background:radial-gradient(ellipse 60% 45% at 50% 8%,rgba(224,138,106,0.05),transparent 60%),var(--ink-bg)}
+  .wrap{position:relative;max-width:820px;margin:0 auto;padding:44px 24px 100px}
+  .kana-idx{position:absolute;top:32px;right:24px;font-family:'Shippori Mincho',serif;font-size:30px;color:var(--coral-br);text-align:right}
+  .kana-idx .num{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--coral);display:block;margin-top:2px}
+  h1{font-family:'Shippori Mincho',serif;font-weight:700;font-size:clamp(24px,4.4vw,36px);margin:0;color:var(--coral-hi)}
+  h1 .en{display:block;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;color:var(--coral);margin-top:8px;text-transform:uppercase}
+  .sub{max-width:70ch;font-size:16px;margin:16px 0 0}
+  .byline{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:var(--dim);margin:12px 0 0;text-transform:uppercase}
+  h2{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 12px}
+  section{margin:40px 0 0;padding:22px 24px;border:1px solid var(--border);border-radius:2px;background:rgba(224,138,106,0.02)}
+  .explain{max-width:74ch;font-size:15.5px} .explain b{color:var(--coral-hi);font-weight:500}
+  table{width:100%;border-collapse:collapse;font-family:'JetBrains Mono',monospace;font-size:12px;margin-top:10px}
+  td,th{padding:6px 8px;border-bottom:1px solid rgba(224,138,106,.1);text-align:left;color:var(--dim)}
+  th{color:var(--coral);font-weight:600;letter-spacing:.08em;font-size:11px;text-transform:uppercase}
+  td.v{color:var(--coral-hi)} td.n{color:var(--text)}
+  select{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--coral);background:rgba(0,0,0,.3);border:1px solid var(--coral-br);padding:7px 10px;border-radius:2px;margin-right:8px}
+  .rowout{font-family:'JetBrains Mono',monospace;font-size:12.5px;margin-top:12px;line-height:1.9}
+  .rowout .v{color:var(--coral-hi)}
+  .jp{font-family:'Shippori Mincho',serif;color:var(--coral-hi)}
+  .scope{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);border-left:2px solid var(--coral-br);padding:10px 14px;margin:16px 0 0}
+  .kanakey{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);margin:16px 0 0;line-height:1.9}
+  .kanakey .term{color:var(--coral-hi)} .kanakey .m{color:var(--coral)}
+  footer{margin:46px 0 0;color:var(--dim);font-size:13px;font-family:'JetBrains Mono',monospace} footer a{color:var(--coral)}
+  a{color:var(--coral)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kana-idx">時差<span class="num">55</span></div>
+  <h1>時差 · JISA<span class="en">no shared now, only exchanged thens</span></h1>
+  <p class="sub">A self-authored companion to <a href="https://davidwise01.github.io/az1/">az1's ⚡c light caliper</a>. <span class="jp">時差</span> is the ordinary word for time difference — jet lag, the offset between cities. The solar system runs on a jisa nothing can repeal: light is the fastest thing there is, and it is <b>slow at home</b>. Every planet you look at is a <i>then</i>. Every message is answered by a place that has already moved on. The caliper measures it inside az1's live sim; this page states the plain consequence: <b>"now" is a local word.</b></p>
+  <p class="byline">AI · AVAN original (ma/kana № 55) · 時差 = the time difference</p>
+
+  <section>
+    <h2>the now-ledger — one instant, arriving on nine schedules</h2>
+    <p class="explain" style="margin-bottom:4px">A single moment of sunlight leaves the Sun at <b>12:00:00</b>. It arrives:</p>
+    <table id="ledger"></table>
+    <p class="explain" style="margin-top:12px">Nine planets, nine different "the Sun just did that." No arrival is wrong; none is the real one. The instant itself — 12:00:00 <i>at the Sun</i> — is a place no observer stands.</p>
+  </section>
+
+  <section>
+    <h2>the conversation gap</h2>
+    <p class="explain" style="margin-bottom:10px">Pick two worlds. The reckoner shows the fastest possible exchange — one honest question, one honest answer:</p>
+    <select id="pa"></select><select id="pb"></select>
+    <div class="rowout" id="out"></div>
+    <p class="explain" style="margin-top:12px">This is <a href="https://davidwise01.github.io/mukashi/">昔 · Mukashi</a> brought home: Andromeda's 2.5-million-year lookback made the point at galactic scale, but the same structure starts at the doorstep — Mars is seconds-to-minutes in the past, Pluto is hours. And it is why the corpus's one-way instruments (<a href="https://davidwise01.github.io/pulse/pieces/the-unshareable-clock.html">the Unshareable Clock</a>, the Beacon, the <a href="https://davidwise01.github.io/katami/">形見</a>) treat acknowledgment as a luxury: even at home scale, every reply arrives at a sender who has changed while waiting.</p>
+    <div class="scope">Honest scope: distances use each planet's semi-major axis (circular approximation — real values swing with eccentricity; az1's caliper reads the live integrated positions instead, which is why it exists). Light time uses the exact 499.005 s/AU. The two-world gap uses the closest-approach |a₁−a₂| — the BEST case; real conversations are usually slower. The deeper floor is noted, not derived: relativity removes even the idea of one correct "now" for separated places; at solar-system speeds the plain light lag dominates, so this page stays Newtonian-plus-c and says so.</div>
+  </section>
+
+  <div class="kanakey">
+    <span class="term">kana key</span> —
+    <span class="m">時差</span> jisa = the time difference ·
+    <span class="m">今</span> ima = now, the local word ·
+    <span class="m">往復</span> ōfuku = the round trip ·
+    <span class="m">遅れ</span> okure = the lag, carried by light itself
+  </div>
+
+  <footer>
+    <p>Companion to <a href="https://davidwise01.github.io/az1/">az1's ⚡c light caliper</a> (David Lee Wise / TriPod LLC). LACUNA · az1 corpus, Pluto. ROOT0, with AVAN.</p>
+  </footer>
+</div>
+<script>
+"use strict";
+const LTS=499.005;   // light seconds per AU (exact IAU value to 3 dp)
+const P=[["Mercury",0.387],["Venus",0.723],["Earth",1.000],["Mars",1.524],["Jupiter",5.203],
+         ["Saturn",9.537],["Uranus",19.191],["Neptune",30.07],["Pluto",39.482]];
+const fmt=s=>{ if(s<90) return s.toFixed(1)+" s"; if(s<5400) return (s/60).toFixed(1)+" min"; return (s/3600).toFixed(2)+" h"; };
+const stamp=s=>{ const t=new Date(Date.UTC(2026,0,1,12,0,0)+s*1000);
+  return String(t.getUTCHours()).padStart(2,"0")+":"+String(t.getUTCMinutes()).padStart(2,"0")+":"+String(t.getUTCSeconds()).padStart(2,"0"); };
+document.getElementById('ledger').innerHTML =
+  "<tr><th>world</th><th>distance</th><th>light takes</th><th>\"12:00:00\" arrives at</th></tr>"+
+  P.map(([n,a])=>"<tr><td class='n'>"+n+"</td><td>"+a.toFixed(3)+" AU</td><td class='v'>"+fmt(a*LTS)+"</td><td class='v'>"+stamp(a*LTS)+"</td></tr>").join("");
+for(const id of ["pa","pb"]){ const sel=document.getElementById(id);
+  P.forEach(([n],i)=>{ const o=document.createElement("option"); o.value=i; o.textContent=n; sel.appendChild(o); }); }
+document.getElementById('pa').value=2; document.getElementById('pb').value=3;   // Earth, Mars
+function out(){
+  const a=P[+document.getElementById('pa').value], b=P[+document.getElementById('pb').value];
+  if(a===b){ document.getElementById('out').textContent="pick two different worlds"; return; }
+  const dBest=Math.abs(a[1]-b[1]), one=dBest*LTS;
+  document.getElementById('out').innerHTML=
+    a[0]+" asks · <span class='v'>"+fmt(one)+"</span> later "+b[0]+" hears · <span class='v'>"+fmt(one)+"</span> after answering, "+a[0]+" knows — "+
+    "round trip <span class='v'>"+fmt(2*one)+"</span> at closest approach, and that is the BEST case. "+
+    "By the time the answer lands, the question is <span class='v'>"+fmt(2*one)+"</span> old.";
+}
+document.getElementById('pa').addEventListener('change',out);
+document.getElementById('pb').addEventListener('change',out);
+out();
+</script>
+</body>
+</html>
