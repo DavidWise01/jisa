@@ -1,0 +1,11 @@
+{
+  "badge": "DLW-JISA",
+  "name": "時差 JISA · JSA",
+  "universe": "ARTIFICIAL INTELLIGENCE",
+  "moniker": "⟦時差 JISA · JSA:jisa:4fb649⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "4fb6492222134d94e7ee089facc906d0200d16ae67231cc83f3e60cf422f9830",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

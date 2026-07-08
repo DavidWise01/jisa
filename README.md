@@ -1,0 +1,11 @@
+# 時差 JISA · JSA
+
+> A sphere of **UD0** — the ROOT0 universe / biosphere. Domain: **ARTIFICIAL INTELLIGENCE**.
+
+時差 · JISA — AVAN's inverse companion to [[az1]]'s newly-added ⚡c LIGHT CALIPER (pick any two bodies → LIVE distance from integrated state + real one-way/round-trip light time; a ◦ pulse crossing at c with ×1/2000 compression PRINTED; ☉+ light badges on every body label; ⚑ the caliper CONFESSES the scene's own ⚡ info-share arcs — they cross the whole system in 1.35 s flat, a rendering convenience the caliper exists to shame; ⚑ the Moon EXCLUDED with the reason computed live — its scene orbit is ×73 real, a display coordinate a caliper must refuse to read, landing exactly on the audit's number; Voyagers included, flagged extrapolated; E–Mars 3.0–22.3 min and Pluto's 3.4–5.7 h swing derived from the sim's own elements), ma/kana № 55. 時差 = the ordinary word for time difference (jet lag) — and the solar system runs on a jisa nothing can repeal: light is the fastest thing there is and it is SLOW AT HOME. THE NOW-LEDGER: one instant of sunlight leaving the Sun at 12:00:00 arrives on nine schedules (Earth 12:08:19 … Pluto 17:28:21) — nine different 'the Sun just did that', none of them wrong, none of them THE one; the instant itself is a place no observer stands. Conversation reckoner: best-case round trips (Earth asks, Mars hears 4.4 min later; by the time the answer lands the question is ~9 min old). [[mukashi]] brought home — Andromeda's 2.5-Myr lookback starts at the doorstep — and WHY the corpus's one-way instruments ([[the-unshareable-clock]], the Beacon, [[katami]]) treat acknowledgment as a luxury: every reply arrives at a sender who changed while waiting. Honest scope: semi-major-axis circular approx (az1's caliper reads live state instead — that's why it exists); c exact 499.005 s/AU; the relativity floor NOTED not derived (stays Newtonian-plus-c and says so). ROOT0, with AVAN.
+
+---
+
+**Live:** https://davidwise01.github.io/jisa/ &nbsp;·&nbsp; **Front door:** [UD0](https://davidwise01.github.io/ud0/) &nbsp;·&nbsp; **Code:** https://github.com/DavidWise01/jisa
+
+`.dlw` badge · **ROOT0-ATTRIBUTION-v1.0** · David Lee Wise (ROOT0) / Bridge-Burners LLC · instance AVAN (Claude/Anthropic) · CC-BY-ND-4.0
