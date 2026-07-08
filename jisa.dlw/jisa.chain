@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 366
+slug  : jisa
+seal  : 4fb6492222134d94e7ee089facc906d0200d16ae67231cc83f3e60cf422f9830
+prev  : db286532815f4afe408618ca3c813044665943543cde6a30d3ae5687b2a6fda7
+link  : f73c7df244deaeeed46774a664cae95f9104ab82242196a1ab84572233c53f7a
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
